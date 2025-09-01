@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Krishi360</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #0d0d0d;
+            color: #ffffff;
+            overflow-x: hidden;
+        }
+
+        .hero-bg {
+            background-image: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.8)), url('https://placehold.co/1920x1080/0d0d0d/87a96b?text=');
+            background-size: cover;
+            background-position: center;
+        }
+
+        /* Initial state for animations (off-screen) */
+        .animate-from-bottom {
+            transform: translateY(50px);
+            opacity: 0;
+            transition: transform 0.8s ease-out, opacity 0.8s ease-out;
+        }
+
+        .animate-from-left {
+            transform: translateX(-50px);
+            opacity: 0;
+            transition: transform 0.8s ease-out, opacity 0.8s ease-out;
+        }
+
+        .animate-from-right {
+            transform: translateX(50px);
+            opacity: 0;
+            transition: transform 0.8s ease-out, opacity 0.8s ease-out;
+        }
+
+        /* Final state for animations (visible) */
+        .is-visible {
+            transform: translateY(0);
+            transform: translateX(0);
+            opacity: 1;
+        }
+    </style>
+</head>
+<body class="bg-gray-950">
+
+    <!-- Header / Hero Section -->
+    <header class="hero-bg min-h-screen flex items-center justify-center text-center px-4 md:px-8">
+        <div class="space-y-6 animate-from-bottom">
+            <h1 class="text-4xl md:text-6xl font-extrabold leading-tight text-white animate-from-bottom" style="transition-delay: 200ms;">
+                Empowering Agriculture with Next-Gen Technology
+            </h1>
+            <p class="text-lg md:text-xl text-gray-300 max-w-2xl mx-auto animate-from-bottom" style="transition-delay: 400ms;">
+                Driving sustainable growth and efficiency with data-driven insights and innovative solutions for the modern farmer.
+            </p>
+            <a href="#services" class="inline-block bg-green-600 hover:bg-green-700 text-white font-bold py-3 px-8 rounded-full shadow-lg transition duration-300 animate-from-bottom" style="transition-delay: 600ms;">
+                Discover Our Services
+            </a>
+        </div>
+    </header>
+
+    <!-- Our Vision Section -->
+    <section class="py-20 px-4 md:px-8 bg-gray-900">
+        <div class="container mx-auto max-w-6xl grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+            <div class="animate-from-left">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4 text-white">Our Vision</h2>
+                <p class="text-lg text-gray-400 leading-relaxed">
+                    We envision a future where technology and agriculture work in harmony to create a more efficient, sustainable, and prosperous food system for everyone. Our mission is to provide farmers with the tools they need to thrive in a changing world, from optimizing crop yields to minimizing environmental impact.
+                </p>
+            </div>
+            <div class="animate-from-right rounded-3xl overflow-hidden shadow-2xl">
+                 <img src="https://placehold.co/1920x1080/0d0d0d/87a96b?text=Vision+Image" alt="Vision" class="w-full h-auto object-cover" />
+            </div>
+        </div>
+    </section>
+
+    <!-- Video Section -->
+    <section class="py-20 px-4 md:px-8 bg-gray-950">
+        <div class="container mx-auto max-w-6xl text-center">
+            <h2 class="text-3xl md:text-4xl font-bold mb-4 text-white animate-from-bottom">
+                A Glimpse into the Future of Farming
+            </h2>
+            <p class="text-lg text-gray-400 mb-12 max-w-2xl mx-auto animate-from-bottom" style="transition-delay: 200ms;">
+                See how Krishi360 is transforming agriculture.
+            </p>
+            <div class="animate-from-bottom" style="transition-delay: 400ms;">
+                <div class="relative overflow-hidden rounded-xl shadow-2xl" style="padding-top: 56.25%;">
+                    <iframe class="absolute top-0 left-0 w-full h-full" src="https://www.youtube.com/embed/oSwOug6i8I8?si=T_cc7jqqP9bOBvfi" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-20 px-4 md:px-8 bg-gray-900">
+        <div class="container mx-auto max-w-6xl text-center">
+            <h2 class="text-3xl md:text-4xl font-bold mb-4 text-white animate-from-bottom">
+                What We Offer
+            </h2>
+            <p class="text-lg text-gray-400 mb-12 max-w-2xl mx-auto animate-from-bottom" style="transition-delay: 200ms;">
+                Our platform provides a suite of powerful services designed to meet the unique needs of modern agriculture.
+            </p>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Service Card 1 -->
+                <div class="bg-gray-800 p-8 rounded-xl shadow-lg animate-from-bottom" style="transition-delay: 200ms;">
+                    <div class="text-green-400 mb-4">
+                        <svg class="h-10 w-10" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-3 7h3m-3 4h3m-6-4h.01M17 16h.01" />
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2 text-white">Crop Advisory</h3>
+                    <p class="text-gray-400">
+                        Receive personalized advice on soil health, irrigation, and pest management.
+                    </p>
+                </div>
+                <!-- Service Card 2 -->
+                <div class="bg-gray-800 p-8 rounded-xl shadow-lg animate-from-bottom" style="transition-delay: 400ms;">
+                    <div class="text-green-400 mb-4">
+                        <svg class="h-10 w-10" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z" />
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2 text-white">AI Disease Prediction</h3>
+                    <p class="text-gray-400">
+                        Leverage our AI models to predict and prevent crop diseases before they spread.
+                    </p>
+                </div>
+                <!-- Service Card 3 -->
+                <div class="bg-gray-800 p-8 rounded-xl shadow-lg animate-from-bottom" style="transition-delay: 600ms;">
+                    <div class="text-green-400 mb-4">
+                        <svg class="h-10 w-10" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V3m0 9v3m0 3.001V21m1-15.422s-2.08.402-2.599 1M12 12c-1.11 0-2.08-.402-2.599-1M4 12h.01M12 4.44V3m7.001 10.588A6 6 0 0012 12c.573 0 1.11.233 1.599.511" />
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2 text-white">Market Insights</h3>
+                    <p class="text-gray-400">
+                        Access real-time market data and commodity prices to make informed decisions.
+                    </p>
+                </div>
+                <!-- Service Card 4 -->
+                <div class="bg-gray-800 p-8 rounded-xl shadow-lg animate-from-bottom" style="transition-delay: 800ms;">
+                    <div class="text-green-400 mb-4">
+                        <svg class="h-10 w-10" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2 text-white">Geospatial Mapping</h3>
+                    <p class="text-gray-400">
+                        Utilize satellite imagery to monitor crop health and field conditions.
+                    </p>
+                </div>
+                <!-- Service Card 5 -->
+                <div class="bg-gray-800 p-8 rounded-xl shadow-lg animate-from-bottom" style="transition-delay: 1000ms;">
+                    <div class="text-green-400 mb-4">
+                        <svg class="h-10 w-10" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4" />
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2 text-white">Supply Chain Management</h3>
+                    <p class="text-gray-400">
+                        Optimize your logistics and track your produce from farm to fork.
+                    </p>
+                </div>
+                <!-- Service Card 6 -->
+                <div class="bg-gray-800 p-8 rounded-xl shadow-lg animate-from-bottom" style="transition-delay: 1200ms;">
+                    <div class="text-green-400 mb-4">
+                        <svg class="h-10 w-10" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 13.255A23.931 23.931 0 0112 15c-3.183 0-6.22-1.5-8.13-4.245m15.856-1.895a25.266 25.266 0 01-4.24-2.222m-7.382-3.136a25.266 25.266 0 01-4.24 2.222M21 12c0-4.97-4.03-9-9-9S3 7.03 3 12m18 0a9 9 0 01-18 0" />
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2 text-white">Product Traceability</h3>
+                    <p class="text-gray-400">
+                        Provide consumers with full transparency on the origin of their food.
+                    </p>
+                </div>
+                <!-- Service Card 7 -->
+                <div class="bg-gray-800 p-8 rounded-xl shadow-lg animate-from-bottom" style="transition-delay: 1400ms;">
+                    <div class="text-green-400 mb-4">
+                        <svg class="h-10 w-10" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.405 9.172 5 7.5 5S4.168 5.405 3 6.253M12 6.253a5 5 0 01-.253-.028m0 0C12.832 5.405 14.172 5 15.5 5s2.668.405 3.832 1.253M12 6.253a5 5 0 010 13.494M12 6.253a5 5 0 00-.253-.028m-6.096-.642C1.674 8.795.556 11.235.5 12c.056.765 1.174 3.205 3.15 5.245M12 19.747c-.832.148-1.688.243-2.553.297m0 0a1 1 0 01-.274-.016M12 19.747a5 5 0 01-.253.028m6.096.642C22.326 15.205 23.444 12.765 23.5 12c-.056-.765-1.174-3.205-3.15-5.245m0 0a5.952 5.952 0 00-.274-.016" />
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2 text-white">Weather Forecasting</h3>
+                    <p class="text-gray-400">
+                        Get hyper-local, accurate weather forecasts to plan your farming activities.
+                    </p>
+                </div>
+                <!-- Service Card 8 -->
+                <div class="bg-gray-800 p-8 rounded-xl shadow-lg animate-from-bottom" style="transition-delay: 1600ms;">
+                    <div class="text-green-400 mb-4">
+                        <svg class="h-10 w-10" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.001 12.001 0 002.944 12c.115 2.112.981 4.14 2.585 5.862A11.955 11.955 0 0112 21.056c2.112-.115 4.14-.981 5.862-2.585A11.955 11.955 0 0121.056 12a12.001 12.001 0 00-3.04-8.618z" />
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2 text-white">Smart Irrigation</h3>
+                    <p class="text-gray-400">
+                        Automatically adjust irrigation schedules based on soil moisture and weather.
+                    </p>
+                </div>
+                 <!-- Service Card 9 -->
+                <div class="bg-gray-800 p-8 rounded-xl shadow-lg animate-from-bottom" style="transition-delay: 1800ms;">
+                    <div class="text-green-400 mb-4">
+                        <svg class="h-10 w-10" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2 text-white">Soil Health Analysis</h3>
+                    <p class="text-gray-400">
+                        Detailed reports on soil nutrients, pH levels, and composition.
+                    </p>
+                </div>
+                <!-- Service Card 10 -->
+                <div class="bg-gray-800 p-8 rounded-xl shadow-lg animate-from-bottom" style="transition-delay: 2000ms;">
+                    <div class="text-green-400 mb-4">
+                        <svg class="h-10 w-10" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.001 12.001 0 002.944 12c.115 2.112.981 4.14 2.585 5.862A11.955 11.955 0 0112 21.056c2.112-.115 4.14-.981 5.862-2.585A11.955 11.955 0 0121.056 12a12.001 12.001 0 00-3.04-8.618z" />
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2 text-white">Automated Machinery</h3>
+                    <p class="text-gray-400">
+                        Integration with smart tractors and drones for automated tasks.
+                    </p>
+                </div>
+                 <!-- Service Card 11 -->
+                <div class="bg-gray-800 p-8 rounded-xl shadow-lg animate-from-bottom" style="transition-delay: 2200ms;">
+                    <div class="text-green-400 mb-4">
+                        <svg class="h-10 w-10" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z" />
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2 text-white">Livestock Monitoring</h3>
+                    <p class="text-gray-400">
+                        Use smart sensors to track animal health and location.
+                    </p>
+                </div>
+                <!-- Service Card 12 -->
+                <div class="bg-gray-800 p-8 rounded-xl shadow-lg animate-from-bottom" style="transition-delay: 2400ms;">
+                    <div class="text-green-400 mb-4">
+                        <svg class="h-10 w-10" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2 text-white">Financial Planning</h3>
+                    <p class="text-gray-400">
+                        Tools to manage budgets, expenses, and farm profitability.
+                    </p>
+                </div>
+                <!-- Service Card 13 -->
+                <div class="bg-gray-800 p-8 rounded-xl shadow-lg animate-from-bottom" style="transition-delay: 2600ms;">
+                    <div class="text-green-400 mb-4">
+                        <svg class="h-10 w-10" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z" />
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2 text-white">Harvest Optimization</h3>
+                    <p class="text-gray-400">
+                        Predict optimal harvest times and plan accordingly for maximum yield.
+                    </p>
+                </div>
+                <!-- Service Card 14 -->
+                <div class="bg-gray-800 p-8 rounded-xl shadow-lg animate-from-bottom" style="transition-delay: 2800ms;">
+                    <div class="text-green-400 mb-4">
+                        <svg class="h-10 w-10" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2 text-white">Farm Automation</h3>
+                    <p class="text-gray-400">
+                        Control and monitor your farm's machinery and systems remotely.
+                    </p>
+                </div>
+                <!-- Service Card 15 -->
+                <div class="bg-gray-800 p-8 rounded-xl shadow-lg animate-from-bottom" style="transition-delay: 3000ms;">
+                    <div class="text-green-400 mb-4">
+                        <svg class="h-10 w-10" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2 text-white">Pest & Weed Control</h3>
+                    <p class="text-gray-400">
+                        Identify and target pests and weeds with precision to minimize damage.
+                    </p>
+                </div>
+                <!-- Service Card 16 -->
+                <div class="bg-gray-800 p-8 rounded-xl shadow-lg animate-from-bottom" style="transition-delay: 3200ms;">
+                    <div class="text-green-400 mb-4">
+                        <svg class="h-10 w-10" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2 text-white">Crop Yield Forecasting</h3>
+                    <p class="text-gray-400">
+                        Accurate predictions of future crop yields based on data analysis.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="py-20 px-4 md:px-8 bg-gray-950">
+        <div class="container mx-auto max-w-6xl text-center">
+            <h2 class="text-3xl md:text-4xl font-bold mb-4 text-white animate-from-bottom">
+                What Our Users Say
+            </h2>
+            <p class="text-lg text-gray-400 mb-12 max-w-2xl mx-auto animate-from-bottom" style="transition-delay: 200ms;">
+                Hear from the farmers who have transformed their operations with Krishi360.
+            </p>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Testimonial Card 1 -->
+                <div class="bg-gray-800 p-8 rounded-xl shadow-lg animate-from-bottom" style="transition-delay: 400ms;">
+                    <p class="text-lg text-gray-300 italic mb-4">"Krishi360 has revolutionized my farm. The market insights and soil analysis tools have led to a 30% increase in my crop yield. It's an indispensable tool for every modern farmer."</p>
+                    <p class="text-white font-bold">- Rajesh Kumar, Punjab</p>
+                </div>
+                <!-- Testimonial Card 2 -->
+                <div class="bg-gray-800 p-8 rounded-xl shadow-lg animate-from-bottom" style="transition-delay: 600ms;">
+                    <p class="text-lg text-gray-300 italic mb-4">"The AI disease prediction feature saved my entire harvest last season. I was able to identify and treat a potential outbreak before it caused any damage. Highly recommend!"</p>
+                    <p class="text-white font-bold">- Priya Sharma, Maharashtra</p>
+                </div>
+                <!-- Testimonial Card 3 -->
+                <div class="bg-gray-800 p-8 rounded-xl shadow-lg animate-from-bottom" style="transition-delay: 800ms;">
+                    <p class="text-lg text-gray-300 italic mb-4">"The platform is so easy to use, even for someone who isn't tech-savvy. I can check weather forecasts and manage my irrigation from anywhere using my phone."</p>
+                    <p class="text-white font-bold">- Sanjay Patil, Karnataka</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us Section -->
+    <section class="py-20 px-4 md:px-8 bg-gray-900">
+        <div class="container mx-auto max-w-6xl text-center">
+            <h2 class="text-3xl md:text-4xl font-bold mb-4 text-white animate-from-bottom">
+                Why Choose Us?
+            </h2>
+            <p class="text-lg text-gray-400 mb-12 max-w-2xl mx-auto animate-from-bottom" style="transition-delay: 200ms;">
+                We are committed to providing the best solutions for modern agriculture.
+            </p>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8 text-center max-w-6xl mx-auto px-4">
+            <!-- Feature Card 1 -->
+            <div class="bg-gray-800 p-8 rounded-xl shadow-lg animate-from-bottom">
+                <div class="text-yellow-400 mb-4">
+                    <svg class="h-10 w-10" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z" />
+                    </svg>
+                </div>
+                <h3 class="text-xl font-bold mb-2 text-white">Data-Driven Insights</h3>
+                <p class="text-gray-400">
+                    Our platform uses advanced analytics to help you make smarter decisions.
+                </p>
+            </div>
+
+            <!-- Feature Card 2 -->
+            <div class="bg-gray-800 p-8 rounded-xl shadow-lg animate-from-bottom" style="transition-delay: 200ms;">
+                <div class="text-yellow-400 mb-4">
+                    <svg class="h-10 w-10" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.001 12.001 0 002.944 12c.115 2.112.981 4.14 2.585 5.862A11.955 11.955 0 0112 21.056c2.112-.115 4.14-.981 5.862-2.585A11.955 11.955 0 0121.056 12a12.001 12.001 0 00-3.04-8.618z" />
+                    </svg>
+                </div>
+                <h3 class="text-xl font-bold mb-2 text-white">Easy to Use</h3>
+                <p class="text-gray-400">
+                    Our platform is designed with a simple, intuitive interface that is easy for farmers to use on any device.
+                </p>
+            </div>
+
+            <!-- Feature Card 3 -->
+            <div class="bg-gray-800 p-8 rounded-xl shadow-lg animate-from-bottom" style="transition-delay: 400ms;">
+                <div class="text-yellow-400 mb-4">
+                    <svg class="h-10 w-10" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 21a9 9 0 100-18 9 9 0 000 18z" />
+                    </svg>
+                </div>
+                <h3 class="text-xl font-bold mb-2 text-white">End-to-End Solutions</h3>
+                <p class="text-gray-400">
+                    From pre-sowing to post-harvest, our services cover the entire agricultural lifecycle.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="py-20 px-4 md:px-8 bg-gray-950">
+        <div class="container mx-auto max-w-6xl text-center">
+            <h2 class="text-3xl md:text-4xl font-bold mb-4 text-white animate-from-bottom">
+                Ready to Get Started?
+            </h2>
+            <p class="text-lg text-gray-400 mb-12 max-w-2xl mx-auto animate-from-bottom" style="transition-delay: 200ms;">
+                Fill out the form below and a member of our team will get in touch with you shortly.
+            </p>
+            <div class="flex justify-center">
+                <iframe class="rounded-xl shadow-2xl w-full max-w-2xl h-[500px] animate-from-bottom" style="transition-delay: 400ms;" src="https://tally.so/r/nWLQrP" frameborder="0" marginheight="0" marginwidth="0" title="Krishi360 Contact Form"></iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer Section -->
+    <footer class="bg-gray-950 text-center py-10 px-8">
+        <p class="text-gray-500 text-sm">© 2024 Krishi360. All rights reserved.</p>
+    </footer>
+
+    <!-- JavaScript for scroll animations -->
+    <script>
+        // Use a DOMContentLoaded listener to ensure the script runs after the page has loaded
+        window.addEventListener('DOMContentLoaded', (event) => {
+            // Select all elements that should animate on scroll
+            const animatedElements = document.querySelectorAll('.animate-from-bottom, .animate-from-left, .animate-from-right');
+
+            // Define the options for the IntersectionObserver
+            const observerOptions = {
+                root: null, // use the viewport as the root
+                rootMargin: '0px',
+                threshold: 0.2 // trigger when 20% of the element is visible
+            };
+
+            // Create a new IntersectionObserver
+            const observer = new IntersectionObserver((entries, observer) => {
+                entries.forEach(entry => {
+                    // Check if the element is intersecting the viewport
+                    if (entry.isIntersecting) {
+                        // If it is, add the 'is-visible' class to trigger the animation
+                        entry.target.classList.add('is-visible');
+                        // Stop observing the element once it's visible to avoid unnecessary checks
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, observerOptions);
+
+            // Observe each of the selected elements
+            animatedElements.forEach(element => {
+                observer.observe(element);
+            });
+        });
+    </script>
+</body>
+</html>
